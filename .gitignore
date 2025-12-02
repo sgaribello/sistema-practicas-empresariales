@@ -1,0 +1,19 @@
+# Archivos de configuración local
+backend/config/database.php
+
+# Logs
+*.log
+
+# Directorios del sistema
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*~
